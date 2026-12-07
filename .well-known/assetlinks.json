@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.curiousbyte.mmr",
+        "sha256_cert_fingerprints": ["24:92:55:47:4C:80:8A:AC:63:AF:7E:16:43:9A:2D:BC:83:39:38:29:69:2F:A7:EF:5D:99:85:A9:BC:66:E7:C1"]
+      }
+    }]
