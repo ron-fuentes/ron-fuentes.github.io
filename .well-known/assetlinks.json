@@ -1,8 +1,11 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "com.curiousbyte.mmr",
-        "sha256_cert_fingerprints": ["24:92:55:47:4C:80:8A:AC:63:AF:7E:16:43:9A:2D:BC:83:39:38:29:69:2F:A7:EF:5D:99:85:A9:BC:66:E7:C1"]
-      }
-    }]
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.curiousbyte.mmr",
+      "sha256_cert_fingerprints":
+        ["BF:0C:29:28:F5:3F:28:9C:D5:E8:65:D7:9D:94:2E:80:E6:0D:6A:96:0D:DF:91:7E:6C:1F:08:45:5C:C8:73:9E"]
+    }
+  }
+]
